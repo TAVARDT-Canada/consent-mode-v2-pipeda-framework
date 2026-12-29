@@ -13,6 +13,11 @@
 
 Personal Information Protection and Electronic Documents Act (PIPEDA: OPC Guidelines for Obtaining Meaningful Consent) & Québec Law 25 (Loi 25, default-off tracking/profiling): zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
 
+## Local Regulatory Requirements
+
+" + "
+".join(f"* {it}" for it in r['checklist_items']) + "
+
 ***
 
 ## 1. Audit your site in 5 seconds (CLI)
