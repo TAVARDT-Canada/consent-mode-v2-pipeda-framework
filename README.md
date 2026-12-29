@@ -132,6 +132,30 @@ npm test
 
 ***
 
+## 5. Frequently Asked Questions (Canadian Legal & Technical FAQ)
+
+### 1. How does this framework satisfy Québec Law 25 (Loi 25) default-off requirements?
+
+Québec Law 25 mandates that technologies identifying, locating, or profiling a user remain deactivated by default. Initializing `ad_storage`, `ad_user_data`, `ad_personalization`, and `analytics_storage` as `denied` enforces default-off compliance until affirmative opt-in.
+
+### 2. What does PIPEDA Meaningful Consent require from a CMP integration?
+
+Under OPC Meaningful Consent Guidelines, organizations must explain what data is collected and with whom it is shared in plain language (English and French in Québec) before calling `window.tavardtUpdateConsent(...)`.
+
+### 3. Are non-Google trackers like Meta Pixel or Clarity blocked automatically?
+
+Yes when marked with `type="text/plain" data-tavardt-consent="marketing"` (or `"analytics"`). The runtime only executes those scripts after explicit category authorization.
+
+### 4. How can a Canadian visitor withdraw consent at any time?
+
+Trigger `window.tavardtResetConsent()` from your cookie preferences link to erase saved consent in `localStorage` and immediately push `denied` updates to GTM.
+
+### 5. How can engineering teams verify PIPEDA and Law 25 readiness in CI/CD?
+
+Run `npx @tavardt-ca/consent-mode-v2-framework https://your-site.ca --strict` or enable the GitHub Action on Pull Requests to fail builds with unblocked pixels or misordered GTM tags.
+
+***
+
 ## Useful Links
 
 * **Free Web Validator (Browser):** https://tools.tavardt.com/ca/consent-mode-v2-checker/
