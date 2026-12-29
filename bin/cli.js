@@ -7,7 +7,7 @@ const { auditHtml, auditUrl, formatMarkdown } = require('../lib/auditor');
 
 function printHelp() {
   console.log(`
-TAVARDT Canada — Consent Mode v2 & PIPEDA & Québec Law 25 Auditor
+TAVARDT: Consent Mode v2 & PIPEDA & Québec Law 25 Auditor
 
 Usage:
   npx @tavardt-ca/consent-mode-v2-framework <url-or-html-file> [options]
@@ -29,11 +29,11 @@ function printScorecard(report) {
   const bar = '#'.repeat(barFilled) + '-'.repeat(20 - barFilled);
   console.log('');
   console.log('==============================================================');
-  console.log('  TAVARDT Canada — Consent Mode v2 & PIPEDA & Québec Law 25 Auditor');
+  console.log('  TAVARDT: Consent Mode v2 & PIPEDA & Québec Law 25 Auditor');
   console.log('==============================================================');
   console.log(`  Target:  ${report.url}`);
   console.log(`  Score:   [${bar}] ${report.score}/100 (Grade ${report.grade})`);
-  console.log(`  Status:  ${report.compliant ? "COMPLIANT (>= 80)" : "ATTENTION — COMPLIANCE / ADS RISK (< 80)"}`);
+  console.log(`  Status:  ${report.compliant ? "COMPLIANT (>= 80)" : "ATTENTION: COMPLIANCE / ADS RISK (< 80)"}`);
   console.log('--------------------------------------------------------------');
   for (const c of report.checks) {
     const badge = c.passed ? '[OK]   ' : '[FAIL] ';

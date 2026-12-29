@@ -1,6 +1,6 @@
-name: 'TAVARDT Canada — Consent Mode v2 & PIPEDA & Québec Law 25 Auditor'
+name: 'TAVARDT: Consent Mode v2 & PIPEDA & Québec Law 25 Auditor'
 description: 'Audits URLs or HTML files for Google Consent Mode v2, pre-consent pixel blocking, and PIPEDA & Québec Law 25 compliance.'
-author: 'TAVARDT Canada'
+author: 'TAVARDT'
 branding:
   icon: 'shield'
   color: 'blue'

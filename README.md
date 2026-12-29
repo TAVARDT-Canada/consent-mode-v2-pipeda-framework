@@ -11,7 +11,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Personal Information Protection and Electronic Documents Act (PIPEDA — OPC Guidelines for Obtaining Meaningful Consent) & Québec Law 25 (Loi 25, default-off tracking/profiling) — zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
+Personal Information Protection and Electronic Documents Act (PIPEDA: OPC Guidelines for Obtaining Meaningful Consent) & Québec Law 25 (Loi 25, default-off tracking/profiling): zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
 
 ***
 
@@ -27,7 +27,7 @@ npx @tavardt-ca/consent-mode-v2-framework https://ag.tavardt.com/ca/
 
 ```text
 ==============================================================
-  TAVARDT Canada — Consent Mode v2 & PIPEDA & Québec Law 25 Auditor
+  TAVARDT: Consent Mode v2 & PIPEDA & Québec Law 25 Auditor
 ==============================================================
   Target:  https://ag.tavardt.com/ca/
   Score:   [####################] 100/100 (Grade A+)

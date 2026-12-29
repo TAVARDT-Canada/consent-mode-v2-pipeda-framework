@@ -1,9 +1,3 @@
-/**
- * Consent Mode v2 & PIPEDA & Québec Law 25 Framework | TAVARDT Canada
- * Technical Standard: Personal Information Protection and Electronic Documents Act (PIPEDA — OPC Guidelines for Obtaining Meaningful Consent) & Québec Law 25 (Loi 25, default-off tracking/profiling)
- * Engineered by TAVARDT (https://ag.tavardt.com/ca/)
- */
-
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) {
     module.exports = factory(root);

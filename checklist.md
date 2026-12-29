@@ -1,7 +1,7 @@
 # PIPEDA & Québec Law 25 Tag Governance Checklist
 
-**Regulatory Framework:** Personal Information Protection and Electronic Documents Act (PIPEDA — OPC Guidelines for Obtaining Meaningful Consent) & Québec Law 25 (Loi 25, default-off tracking/profiling)  
-**Maintained by:** [TAVARDT Canada](https://ag.tavardt.com/ca/)
+**Regulatory Framework:** Personal Information Protection and Electronic Documents Act (PIPEDA: OPC Guidelines for Obtaining Meaningful Consent) & Québec Law 25 (Loi 25, default-off tracking/profiling)  
+**Maintained by:** [TAVARDT](https://ag.tavardt.com/ca/)
 
 ---
 
@@ -19,10 +19,10 @@
 Validate your tag governance using TAVARDT diagnostics:
 
 * [Consent Mode v2 & PIPEDA & Québec Law 25 Validator](https://tools.tavardt.com/ca/consent-mode-v2-checker/)
-* [TAVARDT Canada Diagnostic Portal](https://tools.tavardt.com/ca/)
+* [TAVARDT Diagnostic Portal](https://tools.tavardt.com/ca/)
 
 ---
 
 ## Specialized Advisory
 
-For PIPEDA and Québec Law 25 (CAI) tag governance in Canada, contact **[TAVARDT Canada](https://ag.tavardt.com/ca/contact/)**.
+For PIPEDA and Québec Law 25 (CAI) tag governance in Canada, contact **[TAVARDT](https://ag.tavardt.com/ca/contact/)**.
